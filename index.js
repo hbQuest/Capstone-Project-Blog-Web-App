@@ -2,7 +2,8 @@ import express from "express";
 import bodyParser from "body-parser";
 
 const app = express();
-const port = 3000;
+// Grab the port from the cloud provider, or use 3000 locally
+const PORT = process.env.PORT || 3000;
 
 app.use(express.static("public"));
 
@@ -47,6 +48,6 @@ app.post("/blog", (req, res) => {
   }
 });
 
-app.listen(port, () => {
-  console.log(`Listening on port ${port}`);
+app.listen(PORT, () => {
+  console.log(`Server is running on port ${PORT}`);
 });
