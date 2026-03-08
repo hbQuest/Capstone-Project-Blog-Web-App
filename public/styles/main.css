@@ -1,0 +1,102 @@
+
+
+html {
+    font-size: 20px; /* Default browser size is 16px. 18px or 20px makes a huge difference. */
+}
+
+body {
+    line-height: 1.6; /* Adds breathing room between lines of text */
+    color: #333;
+    margin: 0;
+}
+
+/* Add a height to your carousel so it doesn't collapse */
+#myCarousel {
+    height: 500px; /* Adjust this to how tall you want the slider to be */
+    margin-bottom: 4rem;
+}
+
+.carousel-item {
+    height: 500px; /* Must match the height above */
+}
+
+/* Ensure images/backgrounds inside the carousel fill the space */
+.carousel-item svg, .carousel-item img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+/* Target the <main> tag that you opened in header.ejs */
+main {
+    min-height: 80vh; /* Takes up at least 80% of the screen height */
+    display: block;
+    flex-direction: column;
+    justify-content: flex-start; /* Centers the content vertically */
+    width: 100%;
+}
+
+/* Optional: If you want the Hero image to be even bigger */
+.img-fluid {
+    width: 100%;
+    height: auto;
+    border-radius: 15px; /* Adds a nice rounded look to your background image */
+}
+
+
+.login-container {
+    display: flex;
+    justify-content: center; /* Keeps it horizontally centered */
+    align-items: flex-start; /* Moves it to the top */
+    min-height: 80vh; 
+    padding-top: 50px;      /* Adjust this number to move it higher or lower */
+}
+
+/* Constrain the form width */
+.login-box {
+    width: 100%;
+    max-width: 400px;
+    padding: 5px;
+}
+
+/* Keep the logo size under control */
+.login-logo {
+    width: 380px;
+    height: auto;
+}
+
+.about-container {
+    min-height: 80vh;
+    display: flex;             /* Changed to flex */
+    flex-direction: column;    /* Stack items vertically */
+    align-items: center;       /* Centers items horizontally */
+    justify-content: flex-start; /* Keeps content at the top */
+    padding-top: 50px;         /* Adds a nice gap from the header */
+    width: 100%;
+    text-align: center;        /* Centers the text inside the <p> tag */
+}
+
+.about-content {
+    max-width: 800px;          /* Prevents text from being too wide */
+    margin: 0 auto;            /* Extra insurance for centering */
+    padding: 0 20px;           /* Prevents text from hitting screen edges on mobile */
+}
+
+.profile {
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;       /* Space between image and text */
+    border: 5px solid #f0f0f0; /* Optional: adds a nice border frame */
+}
+
+.signup-card-container {
+  max-width: 600px;
+  margin: 0 auto; /* This centers the box horizontally */
+}
+
+.signup-logo {
+  width: 350px;
+  height: auto;
+}
