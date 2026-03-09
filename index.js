@@ -122,7 +122,8 @@ app.post("/submit-post", (req, res) => {
     id: Date.now().toString(),
     title: newTitle,
     content: newContent,
-    date: postDate
+    date: postDate,
+    author: activeUser
   };
 
   // Push that new object into our array
@@ -148,6 +149,18 @@ app.post("/blog", (req, res) => {
   } else {
     res.render("login.ejs");
   }
+});
+
+// 1. Route to SHOW the edit page
+app.get("/view/:id", (req, res) => {
+  // Grab the ID from the URL
+  const requestedId = req.params.id; 
+  
+  // Search our array to find the post with that exact ID
+  const postToEdit = blogPosts.find(post => post.id === requestedId);
+  
+  // Render the edit page and pass that specific post to it
+  res.render("view.ejs", { email: activeUser, posts: postToEdit });
 });
 
 // 1. Route to SHOW the edit page

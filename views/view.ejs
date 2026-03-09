@@ -1,0 +1,28 @@
+
+<% if (locals.email) { %>
+    <%- include("partials/blog-header.ejs") %>
+<% } else { %>
+    <%- include("partials/header.ejs") %>
+<% } %>
+
+
+<div class="row g-5"> 
+<div class="col-md-8"> 
+
+        <article class="blog-post">
+
+            <h2 class="display-5 link-body-emphasis mb-1"><strong><%= posts.title %></strong></h2> 
+            <p class="blog-post-meta"><%= posts.date %> by <a href="#"><%= posts.author.split('@')[0] %></a></p> 
+            
+            <hr> 
+            <p><%= posts.content %></p>
+
+        </article>
+
+
+<footer class="py-5 text-center text-body-secondary bg-body-tertiary"> 
+     <p class="mb-0"> <a href="#">Back to top</a> </p> 
+</footer>  
+ 
+
+<%- include("partials/footer.ejs") %>
