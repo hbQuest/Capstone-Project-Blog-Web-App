@@ -34,6 +34,16 @@ main {
     flex-direction: column;
     justify-content: flex-start; /* Centers the content vertically */
     width: 100%;
+
+  /* 1. Stop it from growing infinitely wide on big monitors */
+  max-width: 1500px; 
+  
+  /* 2. Push it exactly into the center of the screen */
+  margin: 0 auto;    
+  
+  /* 3. Give it breathing room on the left and right for mobile phones */
+  padding: 0 10px;   
+
 }
 
 /* Optional: If you want the Hero image to be even bigger */

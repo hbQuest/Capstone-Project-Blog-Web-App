@@ -1,4 +1,9 @@
-<%- include("partials/header.ejs") %>
+
+<% if (locals.email) { %>
+    <%- include("partials/blog-header.ejs") %>
+<% } else { %>
+    <%- include("partials/header.ejs") %>
+<% } %>
 
 <div class="about-container">
 <h1>About Me</h1>

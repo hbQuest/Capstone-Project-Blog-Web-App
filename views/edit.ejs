@@ -1,0 +1,29 @@
+
+<% if (locals.email) { %>
+    <%- include("partials/blog-header.ejs") %>
+<% } else { %>
+    <%- include("partials/header.ejs") %>
+<% } %>
+
+<div class="container mt-5" style="max-width: 800px;">
+    <div class="text-center mb-4">
+        <h1 class="h3 mb-3 fw-bold">Edit your post</h1>
+    </div>
+
+    <form action="/update/<%= posts.id %>" method="POST"> 
+        
+        <div class="form-floating mb-3"> 
+            <input type="text" class="form-control" id="floatingTitle" name="title" value="<%= posts.title %>" required> 
+            <label for="floatingTitle">Blog Title</label> 
+        </div> 
+        
+        <div class="form-floating mb-4"> 
+            <textarea class="form-control" id="floatingContent" name="content" style="height: 250px" required><%= posts.content %></textarea>
+            <label for="floatingContent">Blog Content</label> 
+        </div> 
+        
+        <button class="btn btn-success w-100 py-3 fs-5" type="submit">Save Changes</button> 
+    </form> 
+</div>
+
+<%- include("partials/footer.ejs") %>

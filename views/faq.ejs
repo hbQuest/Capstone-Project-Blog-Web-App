@@ -1,5 +1,8 @@
-<%- include("partials/header.ejs") %>
-
+<% if (locals.email) { %>
+    <%- include("partials/blog-header.ejs") %>
+<% } else { %>
+    <%- include("partials/header.ejs") %>
+<% } %>
 
 
 <div class="d-flex flex-column flex-md-row p-4 gap-4 py-md-5 align-items-center justify-content-center">

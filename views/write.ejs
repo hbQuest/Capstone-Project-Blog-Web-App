@@ -1,0 +1,29 @@
+<% if (locals.email) { %>
+    <%- include("partials/blog-header.ejs") %>
+<% } else { %>
+    <%- include("partials/header.ejs") %>
+<% } %>
+
+<div class="container mt-5" style="max-width: 800px;">
+    <div class="text-center mb-4">
+        <img class="mb-4" src="/images/logo.png" alt="logo" width="200">
+        <h1 class="h3 mb-3 fw-bold">Write a new blog post</h1>
+    </div>
+
+    <form action="/submit-post" method="POST"> 
+        
+        <div class="form-floating mb-3"> 
+            <input type="text" class="form-control" id="floatingTitle" placeholder="My Awesome Blog" name="title" required> 
+            <label for="floatingTitle">Blog Title</label> 
+        </div> 
+        
+        <div class="form-floating mb-4"> 
+            <textarea class="form-control" id="floatingContent" placeholder="Start writing..." name="content" style="height: 250px" required></textarea>
+            <label for="floatingContent">Blog Content</label> 
+        </div> 
+        
+        <button class="btn btn-primary w-100 py-3 fs-5" type="submit">Publish Post</button> 
+    </form> 
+</div>
+
+<%- include("partials/footer.ejs") %>
