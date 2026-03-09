@@ -160,7 +160,7 @@ app.get("/view/:id", (req, res) => {
   const postToEdit = blogPosts.find(post => post.id === requestedId);
   
   // Render the edit page and pass that specific post to it
-  res.render("view.ejs", { email: activeUser, posts: postToEdit });
+  res.render("view.ejs", { email: activeUser, posts: postToEdit , otherP: blogPosts});
 });
 
 // 1. Route to SHOW the edit page
